@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Simphiwe/Desktop/smart_retail_forecasting/juypter_notebook/mlruns/0/b0c3ea3d25374fd68c4f0aca57d5e2aa/artifacts
+end_time: 1763544505082
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b0c3ea3d25374fd68c4f0aca57d5e2aa
+run_name: RandomForest_Hyperparameter_Tuning
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763544491660
+status: 4
+tags: []
+user_id: Simphiwe

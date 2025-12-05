@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Simphiwe/Desktop/smart_retail_forecasting/juypter_notebook/mlruns/489513217204059351/7e7722c441f0486184a88938ad25a635/artifacts
+end_time: 1763545318265
+entry_point_name: ''
+experiment_id: '489513217204059351'
+lifecycle_stage: active
+run_id: 7e7722c441f0486184a88938ad25a635
+run_name: RandomForest_Optuna_Tuning
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763545275938
+status: 3
+tags: []
+user_id: Simphiwe

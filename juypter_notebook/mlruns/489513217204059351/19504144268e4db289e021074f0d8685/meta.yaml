@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/Simphiwe/Desktop/smart_retail_forecasting/juypter_notebook/mlruns/489513217204059351/19504144268e4db289e021074f0d8685/artifacts
+end_time: 1763545283240
+entry_point_name: ''
+experiment_id: '489513217204059351'
+lifecycle_stage: active
+run_id: 19504144268e4db289e021074f0d8685
+run_name: aged-calf-547
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763545282024
+status: 3
+tags: []
+user_id: Simphiwe

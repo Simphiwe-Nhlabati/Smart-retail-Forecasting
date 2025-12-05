@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/Simphiwe/Desktop/smart_retail_forecasting/juypter_notebook/mlruns/489513217204059351/models/m-e39b0e65063d409aa707ef97a5ba317d/artifacts
+creation_timestamp: 1763545297494
+experiment_id: '489513217204059351'
+last_updated_timestamp: 1763545318229
+model_id: m-e39b0e65063d409aa707ef97a5ba317d
+model_type: null
+name: best_random_forest_model
+source_run_id: 7e7722c441f0486184a88938ad25a635
+status: 2
+status_message: null
